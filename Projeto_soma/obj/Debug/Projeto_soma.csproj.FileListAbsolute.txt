@@ -1,0 +1,7 @@
+D:\home\giovanni_25325\Documents\projetos de C#\Projeto_soma\bin\Debug\Projeto_soma.exe.config
+D:\home\giovanni_25325\Documents\projetos de C#\Projeto_soma\bin\Debug\Projeto_soma.exe
+D:\home\giovanni_25325\Documents\projetos de C#\Projeto_soma\bin\Debug\Projeto_soma.pdb
+D:\home\giovanni_25325\Documents\projetos de C#\Projeto_soma\obj\Debug\Projeto_soma.csproj.AssemblyReference.cache
+D:\home\giovanni_25325\Documents\projetos de C#\Projeto_soma\obj\Debug\Projeto_soma.csproj.CoreCompileInputs.cache
+D:\home\giovanni_25325\Documents\projetos de C#\Projeto_soma\obj\Debug\Projeto_soma.exe
+D:\home\giovanni_25325\Documents\projetos de C#\Projeto_soma\obj\Debug\Projeto_soma.pdb

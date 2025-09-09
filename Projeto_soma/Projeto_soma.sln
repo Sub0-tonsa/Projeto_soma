@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35514.174 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Projeto_soma", "Projeto_soma.csproj", "{BFF3121B-7C70-44E3-AEE1-4ACC9DBB743B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BFF3121B-7C70-44E3-AEE1-4ACC9DBB743B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BFF3121B-7C70-44E3-AEE1-4ACC9DBB743B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BFF3121B-7C70-44E3-AEE1-4ACC9DBB743B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BFF3121B-7C70-44E3-AEE1-4ACC9DBB743B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
